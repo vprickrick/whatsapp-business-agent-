@@ -1,0 +1,13 @@
+.env
+data/google_credentials.json
+data/google_token.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+.env
+.DS_Store
+data/
+.claude/
